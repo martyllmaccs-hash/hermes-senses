@@ -1,0 +1,4 @@
+name: senses_listen
+version: 0.1.0
+description: Inert middleware marker for the coexistence test only
+provides_middleware: [llm_execution]

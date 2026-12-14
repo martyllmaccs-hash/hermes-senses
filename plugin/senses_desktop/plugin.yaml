@@ -1,0 +1,14 @@
+name: senses_desktop
+version: 0.3.0
+description: "Hermes Senses for Desktop (experimental): when you attach an audio or video file in a Hermes Desktop chat and ask (then or later), that conversation's model hears it (input_audio) on the openai-codex gpt-6.3-astra route. Video watching stays closed until the operator opens one mode (native video_read loop, or the adaptive window). One internal bridge tool registered at startup; no commands or prompt changes; pause/stop/forget by asking. Uses non-public Hermes internals (see docs/DESKTOP.md)."
+author: "hermes-senses project"
+requires_hermes: ">=0.23.3"
+provides_middleware:
+  - llm_execution
+provides_tools:
+  - senses_desktop_video_read
+provides_hooks:
+  - pre_llm_call
+  - on_session_end
+  - transform_llm_output
+  - transform_api_error_classification
